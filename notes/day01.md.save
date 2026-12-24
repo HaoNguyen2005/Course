@@ -1,0 +1,8 @@
+mkdir: tạo thư mục mới
+touch: tạo file rỗng
+echo: in chữ ra màn hình
+> : ghi đè vào file
+>> : ghi thêm vào cuối file
+cat: xem nội dung file
+cp: sao chép file
+rm: xóa file, không khôi phục được

@@ -1,0 +1,15 @@
+SQL - JOIN
+INNER JOIN : ghép 2 bảng, chỉ giữ dòng có ở cả hai bảng
+ON         : ghép dựa vào cột nào (movies.id = boxoffice.movie_id)
+Thứ tự: SELECT - FROM - JOIN - ON - WHERE - ORDER BY - LIMIT
+WHERE so được cột với cột: international_sales > domestic_sales
+Sau WHERE và ORDER BY phải có tên cột
+
+GIT
+git init -b main     : bắt đầu theo dõi thư mục
+git status           : xem file nào thay đổi
+git add <file>       : chọn file để lưu (git add . là tất cả)
+git commit -m "..."  : lưu một mốc trên máy
+git log --oneline    : xem các mốc đã lưu
+git push             : đẩy lên GitHub
+commit = lưu trên máy, push = gửi lên mạng
