@@ -1,0 +1,15 @@
+SQL - LEFT JOIN và NULL
+INNER JOIN : chỉ giữ dòng khớp ở cả hai bảng
+LEFT JOIN  : giữ TẤT CẢ dòng bảng trái (sau FROM), không khớp thì NULL
+NULL       : không có dữ liệu, khác số 0 và chuỗi rỗng
+IS NULL / IS NOT NULL : cách lọc NULL (không dùng = NULL)
+LEFT JOIN + WHERE cột bảng phải IS NULL : tìm thứ không có gì đi kèm
+DISTINCT   : bỏ dòng trùng (xét cả bộ cột đã SELECT)
+
+GIT BRANCH
+git status                : đang ở nhánh nào, file nào thay đổi
+git switch -c day04       : tạo nhánh mới và chuyển sang
+git switch main           : quay về nhánh main
+git push -u origin day04  : đẩy nhánh lên GitHub
+Pull Request              : đề nghị gộp nhánh vào main
+git pull                  : kéo bản mới từ GitHub về máy
