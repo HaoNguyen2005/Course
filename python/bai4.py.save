@@ -1,0 +1,15 @@
+users = [
+    {"name": "Hao", "city": "HCM"},
+    {"name": "Binh", "city": "Dong Nai"},
+    {"name": "Loc", "city": "Hue"},
+    {"name": "Hoa", "city": "HCM"},
+    {"name": "Nga", "city": "HCM"},
+]
+
+count = 0
+for u in users:
+    if u["city"] == "HCM":
+        print(f"{u['name']}, {u['city']}")
+    else:
+        count = count+1
+print(f"So nguoi khong o HCM: {count}")

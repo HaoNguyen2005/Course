@@ -1,0 +1,8 @@
+domestic = 380843261
+international = 555900000
+total = (domestic + international)/1000000
+print (f"Tong Cong: {total}")
+if international>domestic:
+	print("Manh o nuoc ngoai")
+else:
+	print("Manh o trong nuoc")

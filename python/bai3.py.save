@@ -1,0 +1,11 @@
+sales = [380, 555, 268, 475]
+
+total = 0
+count = 0
+
+for s in sales:
+	total = total + s
+	if s>300:
+		count=count+1
+print(f"co cac so lon hon 300: {count}")
+print(f"Tong: {total}")
