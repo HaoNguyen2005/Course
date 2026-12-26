@@ -1,0 +1,10 @@
+name = "Hao"
+age = 21
+gpa = 3.22
+
+print(f"{name}, {age} tuoi, GPA {gpa}")
+
+if gpa >= 3.2:
+    print("Gioi")
+else:
+    print("Kha")
