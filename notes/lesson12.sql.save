@@ -1,0 +1,14 @@
+SQL - GROUP BY va HAVING
+COUNT, SUM, AVG, MIN, MAX : tính trên nhiều dòng
+COUNT(*)    : đếm mọi dòng
+COUNT(cot)  : bỏ qua dòng mà cột đó NULL
+GROUP BY    : chia nhóm rồi tính riêng từng nhóm ("mỗi X" = GROUP BY X)
+GROUP BY cột nào thì SELECT luôn cột đó
+WHERE       : lọc DÒNG, trước khi nhóm (không dùng được SUM, COUNT)
+HAVING      : lọc NHÓM, sau khi nhóm
+a + b       : cộng ngang, trên cùng một dòng
+SUM(a)      : cộng dọc, qua nhiều dòng
+SUM(a + b)  : cộng cả hai
+
+Thứ tự máy chạy:
+FROM/JOIN - WHERE - GROUP BY - HAVING - SELECT - ORDER BY - LIMIT
