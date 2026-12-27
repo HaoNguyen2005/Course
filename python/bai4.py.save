@@ -1,0 +1,17 @@
+def total_million(domestic, international):
+    total = (domestic + international) / 1000000
+    return total
+
+a = total_million(380843261, 555900000)
+b = total_million(268492764, 475066843)
+print(a)
+print(b)
+
+def is_even(years):
+	return years % 2 == 0
+years = [1995, 1998, 1999, 2010]
+
+for y in years:
+	if is_even(y):
+		print(y)
+	
